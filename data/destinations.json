@@ -1,0 +1,796 @@
+{
+  "meta": {
+    "title": "Himachal Pradesh Travel Destinations",
+    "description": "Structured travel data for comparing HP destinations — costs, beauty, treks, and hidden gems.",
+    "fuel_price_inr_per_liter": 96,
+    "car_mileage_km_per_liter": 15,
+    "note": "Fuel costs are one-way estimates from Delhi at ₹96/liter with 15 km/l mileage."
+  },
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Shimla",
+      "region": "Shimla District",
+      "description": "The queen of hill stations and capital of Himachal Pradesh, Shimla blends colonial architecture with towering deodar forests. The famous Mall Road and Jakhu Hill offer stunning panoramic views of snow-capped Himalayan peaks. It remains one of India's most iconic and accessible mountain escapes.",
+      "natural_beauty_rating": 8,
+      "crowdedness": "High",
+      "budget_range": "Medium",
+      "distance_from_cities": {
+        "Delhi_km": 350,
+        "Chandigarh_km": 110
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 2240,
+        "round_trip_inr": 4480,
+        "formula": "(350 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "October–June (avoid monsoon heavy rains; December–February for snow)",
+      "main_attractions": [
+        "Mall Road",
+        "Jakhu Temple & Hill",
+        "Kufri",
+        "Christ Church",
+        "The Ridge"
+      ],
+      "trekking_options": [
+        {
+          "name": "Jakhu Hill Trek",
+          "difficulty": "Easy",
+          "distance_km": 4,
+          "starting_location": "Shimla town center",
+          "coordinates": { "lat": 31.1069, "lng": 77.1825 }
+        },
+        {
+          "name": "Shali Tibba Trek",
+          "difficulty": "Moderate",
+          "distance_km": 16,
+          "starting_location": "Mashobra, Shimla",
+          "coordinates": { "lat": 31.1411, "lng": 77.2393 }
+        }
+      ],
+      "coordinates": { "lat": 31.1048, "lng": 77.1734 },
+      "google_maps_url": "https://maps.google.com/?q=31.1048,77.1734",
+      "nearby_hidden_gems": [
+        "Chail (historic palace & wildlife sanctuary)",
+        "Tattapani (hot springs on Sutlej river)",
+        "Rohru (apple orchards & riverside camping)"
+      ],
+      "ideal_for": ["Couples", "Family trips", "Solo travelers"]
+    },
+    {
+      "id": 2,
+      "name": "Manali",
+      "region": "Kullu District",
+      "description": "Nestled at 2,050 m in the Beas River valley, Manali is the adventure capital of the Western Himalayas. Snow-capped peaks, roaring rivers, and the legendary Rohtang Pass create an electrifying landscape for trekkers, bikers, and honeymooners alike. Old Manali's café culture perfectly complements the wild terrain surrounding it.",
+      "natural_beauty_rating": 9,
+      "crowdedness": "High",
+      "budget_range": "Medium",
+      "distance_from_cities": {
+        "Delhi_km": 540,
+        "Chandigarh_km": 310
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3456,
+        "round_trip_inr": 6912,
+        "formula": "(540 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "October–June (snow activities Dec–Mar; Rohtang Pass open May–Nov)",
+      "main_attractions": [
+        "Rohtang Pass",
+        "Solang Valley",
+        "Hadimba Devi Temple",
+        "Old Manali & Manu Temple",
+        "Beas Kund"
+      ],
+      "trekking_options": [
+        {
+          "name": "Hampta Pass Trek",
+          "difficulty": "Moderate",
+          "distance_km": 35,
+          "starting_location": "Jobra, near Manali",
+          "coordinates": { "lat": 32.2714, "lng": 77.1734 }
+        },
+        {
+          "name": "Beas Kund Trek",
+          "difficulty": "Easy",
+          "distance_km": 14,
+          "starting_location": "Solang Valley base",
+          "coordinates": { "lat": 32.3149, "lng": 77.1519 }
+        },
+        {
+          "name": "Bhrigu Lake Trek",
+          "difficulty": "Moderate",
+          "distance_km": 22,
+          "starting_location": "Vashisht village, Manali",
+          "coordinates": { "lat": 32.2610, "lng": 77.2045 }
+        }
+      ],
+      "coordinates": { "lat": 32.2396, "lng": 77.1887 },
+      "google_maps_url": "https://maps.google.com/?q=32.2396,77.1887",
+      "nearby_hidden_gems": [
+        "Naggar Castle (riverside medieval fort)",
+        "Jana Waterfall (hidden off NH3)",
+        "Sethan Village (quiet snowfall village 14 km from Manali)"
+      ],
+      "ideal_for": ["Couples", "Adventure lovers", "Backpackers", "Family trips"]
+    },
+    {
+      "id": 3,
+      "name": "Dharamshala & McLeod Ganj",
+      "region": "Kangra District",
+      "description": "Home to the Tibetan Government-in-Exile and the Dalai Lama, McLeod Ganj fuses Himalayan peaks with rich Tibetan Buddhist culture. Colourful prayer flags, monasteries, and the backdrop of the Dhauladhar range make every street corner a visual treat. It is a spiritual sanctuary that also serves as the gateway to the challenging Triund and Indrahar Pass treks.",
+      "natural_beauty_rating": 9,
+      "crowdedness": "High",
+      "budget_range": "Low",
+      "distance_from_cities": {
+        "Delhi_km": 475,
+        "Chandigarh_km": 245
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3040,
+        "round_trip_inr": 6080,
+        "formula": "(475 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "March–June, September–November",
+      "main_attractions": [
+        "Namgyal Monastery",
+        "Triund Ridge",
+        "Bhagsu Nag Waterfall",
+        "St. John in the Wilderness Church",
+        "Dharamkot Village"
+      ],
+      "trekking_options": [
+        {
+          "name": "Triund Trek",
+          "difficulty": "Easy",
+          "distance_km": 18,
+          "starting_location": "McLeod Ganj / Dharamkot",
+          "coordinates": { "lat": 32.2527, "lng": 76.3346 }
+        },
+        {
+          "name": "Indrahar Pass Trek",
+          "difficulty": "Hard",
+          "distance_km": 38,
+          "starting_location": "McLeod Ganj",
+          "coordinates": { "lat": 32.2427, "lng": 76.3234 }
+        },
+        {
+          "name": "Kareri Lake Trek",
+          "difficulty": "Moderate",
+          "distance_km": 26,
+          "starting_location": "Kareri Village (22 km from Dharamshala)",
+          "coordinates": { "lat": 32.3527, "lng": 76.3142 }
+        }
+      ],
+      "coordinates": { "lat": 32.2427, "lng": 76.3234 },
+      "google_maps_url": "https://maps.google.com/?q=32.2427,76.3234",
+      "nearby_hidden_gems": [
+        "Dharamkot (quiet village above McLeod Ganj)",
+        "Naddi View Point (panoramic Dhauladhar views)",
+        "Norbulingka Institute (Tibetan arts campus)"
+      ],
+      "ideal_for": ["Solo travelers", "Backpackers", "Couples", "Adventure lovers"]
+    },
+    {
+      "id": 4,
+      "name": "Kasol",
+      "region": "Kullu District (Parvati Valley)",
+      "description": "Kasol, tucked into the Parvati Valley alongside a rushing emerald river, is the backpacker's heartbeat of Himachal Pradesh. Israeli cafés, fragrant pine forests, and a laid-back vibe attract travellers from around the world. It serves as the perfect base for treks to Kheerganga, Malana, and Pin–Parvati Pass.",
+      "natural_beauty_rating": 9,
+      "crowdedness": "Medium",
+      "budget_range": "Low",
+      "distance_from_cities": {
+        "Delhi_km": 510,
+        "Chandigarh_km": 275
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3264,
+        "round_trip_inr": 6528,
+        "formula": "(510 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "March–June, September–November",
+      "main_attractions": [
+        "Parvati River banks",
+        "Chalal Trek village",
+        "Manikaran Sahib Gurudwara (hot springs)",
+        "Rasol Village",
+        "Grahan Village"
+      ],
+      "trekking_options": [
+        {
+          "name": "Kheerganga Trek",
+          "difficulty": "Moderate",
+          "distance_km": 22,
+          "starting_location": "Barshaini village (14 km from Kasol)",
+          "coordinates": { "lat": 32.0550, "lng": 77.3280 }
+        },
+        {
+          "name": "Grahan Village Trek",
+          "difficulty": "Easy",
+          "distance_km": 9,
+          "starting_location": "Kasol",
+          "coordinates": { "lat": 32.0116, "lng": 77.3147 }
+        },
+        {
+          "name": "Pin Parvati Pass Trek",
+          "difficulty": "Hard",
+          "distance_km": 110,
+          "starting_location": "Kaza (Spiti) or Barshaini (Kasol side)",
+          "coordinates": { "lat": 32.0550, "lng": 77.3280 }
+        }
+      ],
+      "coordinates": { "lat": 32.0116, "lng": 77.3147 },
+      "google_maps_url": "https://maps.google.com/?q=32.0116,77.3147",
+      "nearby_hidden_gems": [
+        "Tosh Village (quieter, higher altitude village up-valley)",
+        "Malana Village (ancient self-governed village)",
+        "Pulga & Kalga (remote hamlets beyond Kheerganga trail)"
+      ],
+      "ideal_for": ["Backpackers", "Solo travelers", "Adventure lovers"]
+    },
+    {
+      "id": 5,
+      "name": "Spiti Valley (Kaza)",
+      "region": "Lahaul and Spiti District",
+      "description": "The cold high-altitude desert of Spiti Valley — straddling 3,800 m above sea level — is one of the most dramatic landscapes in all of Asia. Bone-white chortens, fossil-filled riverbanks, and ancient Buddhist monasteries perched impossibly on cliff faces define this trans-Himalayan moonscape. The sheer remoteness and raw beauty make it a bucket-list destination for serious travellers.",
+      "natural_beauty_rating": 10,
+      "crowdedness": "Low",
+      "budget_range": "High",
+      "distance_from_cities": {
+        "Delhi_km": 750,
+        "Chandigarh_km": 520
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 4800,
+        "round_trip_inr": 9600,
+        "formula": "(750 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "June–October (roads closed in winter; July–August is peak)",
+      "main_attractions": [
+        "Key Monastery (4,166 m)",
+        "Dhankar Monastery & Lake",
+        "Chandratal Lake",
+        "Hikkim (world's highest post office)",
+        "Kibber Wildlife Sanctuary"
+      ],
+      "trekking_options": [
+        {
+          "name": "Chandratal Lake Trek",
+          "difficulty": "Moderate",
+          "distance_km": 14,
+          "starting_location": "Batal (on Manali–Kaza road)",
+          "coordinates": { "lat": 32.4756, "lng": 77.6178 }
+        },
+        {
+          "name": "Dhankar to Pin Valley Trek",
+          "difficulty": "Hard",
+          "distance_km": 18,
+          "starting_location": "Dhankar Village",
+          "coordinates": { "lat": 32.0870, "lng": 78.1792 }
+        },
+        {
+          "name": "Kanamo Peak Trek",
+          "difficulty": "Hard",
+          "distance_km": 30,
+          "starting_location": "Kibber Village",
+          "coordinates": { "lat": 32.2024, "lng": 78.1243 }
+        }
+      ],
+      "coordinates": { "lat": 32.2270, "lng": 78.0713 },
+      "google_maps_url": "https://maps.google.com/?q=32.2270,78.0713",
+      "nearby_hidden_gems": [
+        "Lhalung Village (ancient monastery, zero crowds)",
+        "Langza Village (fossil hunting, Buddha statue at 4,400 m)",
+        "Komic Village (one of the world's highest inhabited villages)"
+      ],
+      "ideal_for": ["Adventure lovers", "Backpackers", "Solo travelers"]
+    },
+    {
+      "id": 6,
+      "name": "Chitkul",
+      "region": "Kinnaur District",
+      "description": "Chitkul is the last inhabited village on the Indo-Tibet border accessible by road — a place where Himalayan wilderness meets centuries-old Kinnauri culture. Apple and pea fields cascade into the crystal-clear Baspa River as jagged snowy peaks stand guard overhead. The village's wooden temples and warm locals make it an unforgettable end-of-the-road experience.",
+      "natural_beauty_rating": 10,
+      "crowdedness": "Low",
+      "budget_range": "Medium",
+      "distance_from_cities": {
+        "Delhi_km": 625,
+        "Chandigarh_km": 395
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 4000,
+        "round_trip_inr": 8000,
+        "formula": "(625 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "May–October",
+      "main_attractions": [
+        "Baspa River & meadows",
+        "Chitkul Village Temple (Mathi Devta)",
+        "Borasu Pass trailhead",
+        "Sangla Valley viewpoints",
+        "Tibetan border checkpoint"
+      ],
+      "trekking_options": [
+        {
+          "name": "Chitkul to Borasu Pass Trek",
+          "difficulty": "Hard",
+          "distance_km": 40,
+          "starting_location": "Chitkul Village",
+          "coordinates": { "lat": 31.3473, "lng": 78.4390 }
+        },
+        {
+          "name": "Chitkul Meadows Walk",
+          "difficulty": "Easy",
+          "distance_km": 5,
+          "starting_location": "Chitkul Village centre",
+          "coordinates": { "lat": 31.3473, "lng": 78.4390 }
+        }
+      ],
+      "coordinates": { "lat": 31.3473, "lng": 78.4390 },
+      "google_maps_url": "https://maps.google.com/?q=31.3473,78.4390",
+      "nearby_hidden_gems": [
+        "Sangla Valley (wider Kinnaur valley below)",
+        "Rakcham Village (quieter stop before Chitkul)",
+        "Kamru Fort (stone & wood fortress near Sangla)"
+      ],
+      "ideal_for": ["Solo travelers", "Couples", "Adventure lovers", "Backpackers"]
+    },
+    {
+      "id": 7,
+      "name": "Tirthan Valley",
+      "region": "Kullu District",
+      "description": "The Great Himalayan National Park (UNESCO World Heritage Site) guards the heart of the serene Tirthan Valley, where turquoise trout streams wind through dense old-growth forests. Far quieter than Manali or Kasol, Tirthan rewards slow travellers with unfiltered Himalayan beauty and village homestays. It is an ecological paradise ideal for birdwatching, trout fishing, and gentle forest walks.",
+      "natural_beauty_rating": 9,
+      "crowdedness": "Low",
+      "budget_range": "Low",
+      "distance_from_cities": {
+        "Delhi_km": 500,
+        "Chandigarh_km": 270
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3200,
+        "round_trip_inr": 6400,
+        "formula": "(500 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "April–June, September–November",
+      "main_attractions": [
+        "Great Himalayan National Park",
+        "Tirthan River trout fishing",
+        "Chhoie Waterfall",
+        "Jalori Pass",
+        "Serolsar Lake"
+      ],
+      "trekking_options": [
+        {
+          "name": "Serolsar Lake Trek",
+          "difficulty": "Easy",
+          "distance_km": 5,
+          "starting_location": "Jalori Pass (top)",
+          "coordinates": { "lat": 31.5452, "lng": 77.3977 }
+        },
+        {
+          "name": "Tirthan to Rolla Forest Camp Trek",
+          "difficulty": "Moderate",
+          "distance_km": 24,
+          "starting_location": "Gushaini Village, Tirthan Valley",
+          "coordinates": { "lat": 31.6271, "lng": 77.4284 }
+        },
+        {
+          "name": "Bashleo Pass Trek",
+          "difficulty": "Hard",
+          "distance_km": 35,
+          "starting_location": "Shoja Village via Jalori Pass",
+          "coordinates": { "lat": 31.5600, "lng": 77.3900 }
+        }
+      ],
+      "coordinates": { "lat": 31.6271, "lng": 77.4284 },
+      "google_maps_url": "https://maps.google.com/?q=31.6271,77.4284",
+      "nearby_hidden_gems": [
+        "Jibhi (charming wooden-house village, 10 km away)",
+        "Shoja (tiny hamlet above Jalori Pass)",
+        "Bagipul Waterfall (accessible 2 km trek from Gushaini)"
+      ],
+      "ideal_for": ["Solo travelers", "Couples", "Backpackers", "Family trips"]
+    },
+    {
+      "id": 8,
+      "name": "Jibhi",
+      "region": "Kullu District (Banjar Valley)",
+      "description": "Jibhi is a postcard-pretty hamlet of slate-roofed Himachali homes, apple orchards, and a babbling brook — one of Himachal's best-kept secrets for slow travel. Wooden bridges, ancient temples, and dense deodar forests surround the village at every turn. The absence of mobile connectivity in some pockets only adds to its deeply peaceful, off-grid charm.",
+      "natural_beauty_rating": 9,
+      "crowdedness": "Low",
+      "budget_range": "Low",
+      "distance_from_cities": {
+        "Delhi_km": 500,
+        "Chandigarh_km": 270
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3200,
+        "round_trip_inr": 6400,
+        "formula": "(500 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "March–June, September–November",
+      "main_attractions": [
+        "Jibhi Waterfall",
+        "Jalori Pass (10 km)",
+        "Chehni Kothi Tower",
+        "Shringa Rishi Temple, Banjar",
+        "Ghiyagi Village"
+      ],
+      "trekking_options": [
+        {
+          "name": "Jibhi to Jalori Pass Trek",
+          "difficulty": "Easy",
+          "distance_km": 10,
+          "starting_location": "Jibhi Village",
+          "coordinates": { "lat": 31.7271, "lng": 77.3726 }
+        },
+        {
+          "name": "Raghupur Fort Trek",
+          "difficulty": "Easy",
+          "distance_km": 6,
+          "starting_location": "Jalori Pass top",
+          "coordinates": { "lat": 31.5452, "lng": 77.3977 }
+        }
+      ],
+      "coordinates": { "lat": 31.7271, "lng": 77.3726 },
+      "google_maps_url": "https://maps.google.com/?q=31.7271,77.3726",
+      "nearby_hidden_gems": [
+        "Ghiyagi (15th-century stone tower village)",
+        "Kullu Nag Temple, Banjar",
+        "Pundrik Lake (high altitude lake near Jalori Pass)"
+      ],
+      "ideal_for": ["Solo travelers", "Couples", "Backpackers"]
+    },
+    {
+      "id": 9,
+      "name": "Bir Billing",
+      "region": "Kangra District",
+      "description": "Bir is the paragliding capital of India and a world-class destination for adventure aviation, with Billing (2,400 m) serving as the take-off site and Bir as the peaceful landing zone. Tibetan monasteries, organic tea gardens, and a vibrant backpacker community give Bir a unique spiritual-adventurous duality. The 2015 Paragliding World Cup was hosted here, cementing its global reputation.",
+      "natural_beauty_rating": 8,
+      "crowdedness": "Medium",
+      "budget_range": "Medium",
+      "distance_from_cities": {
+        "Delhi_km": 495,
+        "Chandigarh_km": 265
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3168,
+        "round_trip_inr": 6336,
+        "formula": "(495 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "March–May, September–November (best paragliding weather)",
+      "main_attractions": [
+        "Paragliding from Billing",
+        "Chokling Monastery",
+        "Tibetan Colony & tea shops",
+        "Bir Tea Factory",
+        "Gunehar Village (art community)"
+      ],
+      "trekking_options": [
+        {
+          "name": "Billing Trek (Bir to Billing)",
+          "difficulty": "Moderate",
+          "distance_km": 14,
+          "starting_location": "Bir Village",
+          "coordinates": { "lat": 32.0422, "lng": 76.7241 }
+        },
+        {
+          "name": "Rajgundha Valley Trek",
+          "difficulty": "Moderate",
+          "distance_km": 24,
+          "starting_location": "Billing (top)",
+          "coordinates": { "lat": 32.0819, "lng": 76.7183 }
+        }
+      ],
+      "coordinates": { "lat": 32.0422, "lng": 76.7241 },
+      "google_maps_url": "https://maps.google.com/?q=32.0422,76.7241",
+      "nearby_hidden_gems": [
+        "Gunehar (small arts village on the Uhl river)",
+        "Drukpa Kagyu Monastery, Bir",
+        "Baijnath Temple (12th century Shiva temple)"
+      ],
+      "ideal_for": ["Adventure lovers", "Solo travelers", "Backpackers"]
+    },
+    {
+      "id": 10,
+      "name": "Kalpa",
+      "region": "Kinnaur District",
+      "description": "Perched dramatically above the Sutlej river gorge at 2,960 m, Kalpa offers some of the most jaw-dropping face-to-face views of the Kinnaur Kailash range (6,050 m) you will find anywhere in India. The village retains centuries-old Kinnauri architecture — stacked stone homes with carved wooden balconies — alongside traditional temples. Crisp mountain air, apple blossom in spring, and absolute quiet define the Kalpa experience.",
+      "natural_beauty_rating": 10,
+      "crowdedness": "Low",
+      "budget_range": "Medium",
+      "distance_from_cities": {
+        "Delhi_km": 675,
+        "Chandigarh_km": 445
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 4320,
+        "round_trip_inr": 8640,
+        "formula": "(675 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "March–June (apple blossom), September–November",
+      "main_attractions": [
+        "Kinnaur Kailash viewpoint",
+        "Suicide Point viewpoint",
+        "Hu-Bu-Lan-Kar Monastery",
+        "Roghi Village walk",
+        "Recong Peo market"
+      ],
+      "trekking_options": [
+        {
+          "name": "Roghi Village Loop Trek",
+          "difficulty": "Easy",
+          "distance_km": 7,
+          "starting_location": "Kalpa",
+          "coordinates": { "lat": 31.5319, "lng": 78.2548 }
+        },
+        {
+          "name": "Kinnaur Kailash Parikrama",
+          "difficulty": "Hard",
+          "distance_km": 80,
+          "starting_location": "Thangi Village, Spiti side",
+          "coordinates": { "lat": 31.6200, "lng": 78.4800 }
+        }
+      ],
+      "coordinates": { "lat": 31.5319, "lng": 78.2548 },
+      "google_maps_url": "https://maps.google.com/?q=31.5319,78.2548",
+      "nearby_hidden_gems": [
+        "Nako Lake (turquoise high-altitude lake village)",
+        "Puh Village (apple orchards, ancient fort)",
+        "Sapni Castle (medieval riverside fort)"
+      ],
+      "ideal_for": ["Solo travelers", "Couples", "Adventure lovers"]
+    },
+    {
+      "id": 11,
+      "name": "Sangla Valley",
+      "region": "Kinnaur District",
+      "description": "Sangla Valley, carved by the icy Baspa River, is a lush green world of apple orchards, emerald forests, and towering granite peaks — a dramatic contrast to the arid Spiti plateau nearby. The valley's Kinnauri villages preserve ancient temples, distinctive wooden architecture, and a culture largely unchanged for centuries. Its fairytale scenery has made it a favourite of photographers and discerning mountain lovers.",
+      "natural_beauty_rating": 9,
+      "crowdedness": "Low",
+      "budget_range": "Medium",
+      "distance_from_cities": {
+        "Delhi_km": 620,
+        "Chandigarh_km": 390
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3968,
+        "round_trip_inr": 7936,
+        "formula": "(620 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "May–October",
+      "main_attractions": [
+        "Sangla Meadows",
+        "Kamru Fort",
+        "Baspa River",
+        "Bering Nag Temple",
+        "Chitkul (end of valley)"
+      ],
+      "trekking_options": [
+        {
+          "name": "Sangla to Chitkul Valley Walk",
+          "difficulty": "Easy",
+          "distance_km": 28,
+          "starting_location": "Sangla Village",
+          "coordinates": { "lat": 31.4162, "lng": 78.2413 }
+        },
+        {
+          "name": "Rupin Pass Trek",
+          "difficulty": "Hard",
+          "distance_km": 55,
+          "starting_location": "Dhaula Village, Uttarkashi (or reverse from Sangla)",
+          "coordinates": { "lat": 31.3500, "lng": 78.3000 }
+        }
+      ],
+      "coordinates": { "lat": 31.4162, "lng": 78.2413 },
+      "google_maps_url": "https://maps.google.com/?q=31.4162,78.2413",
+      "nearby_hidden_gems": [
+        "Rakcham Village (serene hamlet 6 km before Chitkul)",
+        "Tapri (entry point hot spring village at Baspa confluence)",
+        "Wangtu Bridge viewpoint"
+      ],
+      "ideal_for": ["Solo travelers", "Couples", "Backpackers", "Family trips"]
+    },
+    {
+      "id": 12,
+      "name": "Khajjiar",
+      "region": "Chamba District",
+      "description": "Often called the 'Mini Switzerland of India', Khajjiar is a small circular meadow ringed by dense cedar forests and cradling a small lake at its centre — a scene of quiet pastoral perfection. The altitude of 1,920 m ensures cool temperatures even in summer and occasional snowfall in winter. The Swiss ambassador's comparison in 1992 earned the region an official Switzerland miniature signpost, now a popular photo stop.",
+      "natural_beauty_rating": 8,
+      "crowdedness": "Medium",
+      "budget_range": "Low",
+      "distance_from_cities": {
+        "Delhi_km": 540,
+        "Chandigarh_km": 310
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3456,
+        "round_trip_inr": 6912,
+        "formula": "(540 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "April–June, October–December (snow)",
+      "main_attractions": [
+        "Khajjiar Lake & meadow",
+        "Khajji Nag Temple (12th century)",
+        "Dalhousie (24 km)",
+        "Chamera Lake",
+        "Kalatop Wildlife Sanctuary"
+      ],
+      "trekking_options": [
+        {
+          "name": "Khajjiar to Dalhousie Trek",
+          "difficulty": "Easy",
+          "distance_km": 24,
+          "starting_location": "Khajjiar meadow",
+          "coordinates": { "lat": 32.5375, "lng": 76.0280 }
+        },
+        {
+          "name": "Kalatop Trek",
+          "difficulty": "Easy",
+          "distance_km": 9,
+          "starting_location": "Dalhousie Forest Rest House",
+          "coordinates": { "lat": 32.5417, "lng": 75.9990 }
+        }
+      ],
+      "coordinates": { "lat": 32.5375, "lng": 76.0280 },
+      "google_maps_url": "https://maps.google.com/?q=32.5375,76.0280",
+      "nearby_hidden_gems": [
+        "Bakrota Hills walk, Dalhousie",
+        "Subhash Baoli (peaceful spring in cedar forest)",
+        "Sach Pass (extreme mountain pass, 4,420 m)"
+      ],
+      "ideal_for": ["Family trips", "Couples", "Solo travelers"]
+    },
+    {
+      "id": 13,
+      "name": "Kheerganga",
+      "region": "Kullu District (Parvati Valley)",
+      "description": "Kheerganga is a high-altitude meadow at 2,960 m famous for its natural hot water springs that steam amid mountain wildflowers and panoramic Himalayan views. The trek through the Parvati Valley's dense forests and riverside trails is itself a highlight, culminating in a soak in the sacred Parvati Kund. Camping under a star-scattered sky here is a deeply spiritual and adventurous experience.",
+      "natural_beauty_rating": 9,
+      "crowdedness": "Medium",
+      "budget_range": "Low",
+      "distance_from_cities": {
+        "Delhi_km": 520,
+        "Chandigarh_km": 285
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3328,
+        "round_trip_inr": 6656,
+        "formula": "(520 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "May–October (avoid post-July landslide season)",
+      "main_attractions": [
+        "Hot water spring (Parvati Kund)",
+        "Shiva Temple at summit",
+        "Panoramic Himalayan views",
+        "Camping meadows",
+        "Parvati Valley forest trail"
+      ],
+      "trekking_options": [
+        {
+          "name": "Kheerganga Trek (via Nakthan)",
+          "difficulty": "Moderate",
+          "distance_km": 22,
+          "starting_location": "Barshaini Village",
+          "coordinates": { "lat": 32.0550, "lng": 77.3280 }
+        },
+        {
+          "name": "Kheerganga to Tunda Bhuj Extension",
+          "difficulty": "Hard",
+          "distance_km": 12,
+          "starting_location": "Kheerganga meadow",
+          "coordinates": { "lat": 32.0833, "lng": 77.3333 }
+        }
+      ],
+      "coordinates": { "lat": 32.0833, "lng": 77.3333 },
+      "google_maps_url": "https://maps.google.com/?q=32.0833,77.3333",
+      "nearby_hidden_gems": [
+        "Tosh Village (quieter base above Kheerganga trail)",
+        "Kalga & Pulga (remote hamlets beyond Kheerganga)",
+        "Manikaran Sahib (sacred hot spring Gurudwara, 14 km from Barshaini)"
+      ],
+      "ideal_for": ["Backpackers", "Adventure lovers", "Solo travelers"]
+    },
+    {
+      "id": 14,
+      "name": "Dalhousie",
+      "region": "Chamba District",
+      "description": "A graceful Victorian hill station built by the British in 1854, Dalhousie spreads across five hills at elevations between 1,525–2,378 m with panoramic views of the Pir Panjal and Dhauladhar ranges. Charming colonial bungalows, gothic churches, and winding cart roads give it a nostalgic elegance that has attracted poets and freedom fighters alike. It is a perfect blend of natural splendour and historical character.",
+      "natural_beauty_rating": 8,
+      "crowdedness": "Medium",
+      "budget_range": "Low",
+      "distance_from_cities": {
+        "Delhi_km": 540,
+        "Chandigarh_km": 310
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3456,
+        "round_trip_inr": 6912,
+        "formula": "(540 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "March–June, October–December",
+      "main_attractions": [
+        "Panchpula waterfall",
+        "Subhash Chowk & Gandhi Chowk",
+        "St. Francis Church",
+        "Satdhara Falls",
+        "Dainkund Peak (Singing Hill)"
+      ],
+      "trekking_options": [
+        {
+          "name": "Dainkund Peak Trek",
+          "difficulty": "Easy",
+          "distance_km": 7,
+          "starting_location": "Pholani Devi Temple, near Dalhousie",
+          "coordinates": { "lat": 32.5377, "lng": 75.9742 }
+        },
+        {
+          "name": "Dalhousie to Khajjiar Trail",
+          "difficulty": "Easy",
+          "distance_km": 24,
+          "starting_location": "Dalhousie town",
+          "coordinates": { "lat": 32.5377, "lng": 75.9742 }
+        }
+      ],
+      "coordinates": { "lat": 32.5377, "lng": 75.9742 },
+      "google_maps_url": "https://maps.google.com/?q=32.5377,75.9742",
+      "nearby_hidden_gems": [
+        "Chamba Town (ancient temples & Chaugan ground)",
+        "Lohali Village (hidden waterfall village near Dalhousie)",
+        "Kalatop Wildlife Sanctuary"
+      ],
+      "ideal_for": ["Family trips", "Couples", "Solo travelers"]
+    },
+    {
+      "id": 15,
+      "name": "Lahaul Valley (Keylong)",
+      "region": "Lahaul and Spiti District",
+      "description": "Lahaul Valley is a high-altitude corridor between Rohtang Pass and Baralacha La, linking Manali to Leh through surreal landscapes of blue rivers, barley fields, and whitewashed monasteries. Less visited than Spiti, Lahaul rewards travellers with untouched Himalayan culture, dramatic gorges, and the turquoise Chandra–Bhaga river system. It's an ideal stopover on the legendary Manali–Leh Highway.",
+      "natural_beauty_rating": 9,
+      "crowdedness": "Low",
+      "budget_range": "High",
+      "distance_from_cities": {
+        "Delhi_km": 600,
+        "Chandigarh_km": 370
+      },
+      "estimated_fuel_cost_from_delhi": {
+        "one_way_inr": 3840,
+        "round_trip_inr": 7680,
+        "formula": "(600 km / 15 kmpl) × ₹96"
+      },
+      "best_time_to_visit": "June–September (Rohtang and Baralacha passes open)",
+      "main_attractions": [
+        "Trilokinath Temple",
+        "Chandratal Lake (via Batal)",
+        "Kardang Monastery",
+        "Shiva Temple, Keylong",
+        "Baralacha La pass (4,890 m)"
+      ],
+      "trekking_options": [
+        {
+          "name": "Hampta Pass Trek (Lahaul side)",
+          "difficulty": "Moderate",
+          "distance_km": 35,
+          "starting_location": "Chatru Village, Lahaul",
+          "coordinates": { "lat": 32.3817, "lng": 77.2752 }
+        },
+        {
+          "name": "Miyar Valley Trek",
+          "difficulty": "Hard",
+          "distance_km": 60,
+          "starting_location": "Urgos Village, Lahaul",
+          "coordinates": { "lat": 33.0500, "lng": 76.9000 }
+        }
+      ],
+      "coordinates": { "lat": 32.5905, "lng": 76.9972 },
+      "google_maps_url": "https://maps.google.com/?q=32.5905,76.9972",
+      "nearby_hidden_gems": [
+        "Sissu (easy waterfall day trip)",
+        "Gondhla Fort (crumbling medieval tower fort)",
+        "Urgos Glacier (very remote, pristine glacier)"
+      ],
+      "ideal_for": ["Adventure lovers", "Solo travelers", "Backpackers"]
+    }
+  ]
+}
