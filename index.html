@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safarnama — Himachal Pradesh Travel Explorer</title>
+  <meta name="description" content="Compare Himachal Pradesh travel destinations by cost, distance, natural beauty, and trekking opportunities. Features live-location distance calculator." />
+
+  <!-- Leaflet CSS (map) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <!-- App CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════ HEADER ═══════════════════════════ -->
+<header>
+  <h1>🏔️ Safarnama</h1>
+  <p>Himachal Pradesh Travel Destination Explorer</p>
+  <span class="header-badge">15 destinations · Live distance calculator · Compare tool</span>
+</header>
+
+<!-- ═══════════════════════ MAIN ════════════════════════════ -->
+<main>
+
+  <!-- ─── Toolbar ─── -->
+  <div class="toolbar">
+    <div class="toolbar-left">
+      <div class="search-box">
+        <span class="icon">🔍</span>
+        <input type="text" id="search" placeholder="Search destinations, regions, activities…" aria-label="Search destinations" />
+      </div>
+
+      <select class="filter-select" id="filter-crowd" aria-label="Filter by crowd level">
+        <option value="">👥 Any crowd level</option>
+        <option value="Low">Low crowd</option>
+        <option value="Medium">Medium crowd</option>
+        <option value="High">High crowd</option>
+      </select>
+
+      <select class="filter-select" id="filter-budget" aria-label="Filter by budget">
+        <option value="">💰 Any budget</option>
+        <option value="Low">Low budget</option>
+        <option value="Medium">Medium budget</option>
+        <option value="High">High budget</option>
+      </select>
+
+      <select class="filter-select" id="filter-ideal" aria-label="Filter by traveller type">
+        <option value="">🎒 Any traveller type</option>
+        <option value="Solo travelers">Solo travelers</option>
+        <option value="Couples">Couples</option>
+        <option value="Backpackers">Backpackers</option>
+        <option value="Adventure lovers">Adventure lovers</option>
+        <option value="Family trips">Family trips</option>
+      </select>
+
+      <select class="filter-select" id="sort" aria-label="Sort destinations">
+        <option value="default">📋 Default order</option>
+        <option value="beauty-desc">⭐ Beauty (high→low)</option>
+        <option value="beauty-asc">⭐ Beauty (low→high)</option>
+        <option value="dist-asc">🚗 Distance (nearest first)</option>
+        <option value="dist-desc">🚗 Distance (farthest first)</option>
+        <option value="fuel-asc">⛽ Fuel cost (lowest first)</option>
+        <option value="fuel-desc">⛽ Fuel cost (highest first)</option>
+      </select>
+
+      <button class="btn btn-outline" id="reset-filters">↺ Reset</button>
+    </div>
+
+    <div class="toolbar-right">
+      <p class="results-summary" id="result-count">Loading…</p>
+    </div>
+  </div>
+
+  <!-- ─── Compare sticky bar ─── -->
+  <div class="compare-bar" id="compare-bar" role="region" aria-label="Compare selected destinations">
+    <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+      <span style="font-weight:700;font-size:0.9rem">⇄ Comparing:</span>
+      <div class="compare-bar-chips" id="compare-chips"></div>
+    </div>
+    <button class="btn btn-accent" id="compare-btn">📊 Open Comparison Table</button>
+  </div>
+
+  <!-- ─── Destination grid ─── -->
+  <div class="destination-grid" id="destination-grid" role="list" aria-label="Himachal Pradesh destinations">
+    <!-- Filled by JS -->
+    <div class="empty-state" style="grid-column:1/-1">
+      <span class="icon">🌄</span>
+      <h3>Loading destinations…</h3>
+      <p>Fetching travel data for Himachal Pradesh.</p>
+    </div>
+  </div>
+
+  <!-- ─── Map Section ─── -->
+  <section class="map-section" id="map-section">
+    <h2>🗺️ Interactive Map &amp; Distance Calculator</h2>
+    <p>Explore all destinations on the map. Use the <strong>live location</strong> feature to calculate driving distances and fuel costs from <em>your current position</em> to every destination.</p>
+
+    <div class="map-controls">
+      <label>📍 Distance from my location:</label>
+      <button class="btn btn-primary" id="locate-btn">📍 Use My Live Location</button>
+      <span id="locate-status" style="font-size:0.82rem;color:var(--text-muted)"></span>
+    </div>
+
+    <!-- Leaflet map container -->
+    <div id="map" role="region" aria-label="Interactive map of Himachal Pradesh destinations"></div>
+
+    <!-- Distance results table -->
+    <div class="distance-results" id="distance-results">
+      <h3>📏 Distances from Your Location (sorted by proximity)</h3>
+      <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.75rem">
+        Straight-line distances use the Haversine formula. Road distances are estimated as ~1.35× straight-line — actual roads in the Himalayas may vary.
+        Fuel cost assumes ₹96/litre at 15 km/litre mileage.
+      </p>
+      <div style="overflow-x:auto">
+        <table class="distance-table">
+          <thead>
+            <tr>
+              <th>Destination</th>
+              <th>Straight-line</th>
+              <th>Est. Road Distance</th>
+              <th>⛽ Fuel (one-way)</th>
+              <th>⛽ Fuel (round-trip)</th>
+              <th>Map</th>
+            </tr>
+          </thead>
+          <tbody id="distance-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════ COMPARE MODAL ══════════════════ -->
+<div class="modal-overlay" id="compare-modal" role="dialog" aria-modal="true" aria-label="Destination comparison table">
+  <div class="modal">
+    <div class="modal-header">
+      <h2>📊 Side-by-Side Destination Comparison</h2>
+      <button class="modal-close" id="modal-close" aria-label="Close comparison">✕</button>
+    </div>
+    <div class="modal-body" id="compare-modal-body">
+      <!-- Filled by JS -->
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ TOAST CONTAINER ════════════════ -->
+<div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+<!-- ═══════════════════════ FOOTER ═════════════════════════ -->
+<footer style="text-align:center;padding:1.5rem 1rem;font-size:0.82rem;color:#5a7060;border-top:1px solid #d4e4d8;margin-top:2rem">
+  <strong>Safarnama</strong> — Himachal Pradesh Travel Explorer &nbsp;|&nbsp;
+  Data is indicative. Always verify current road conditions and fuel prices before travel. &nbsp;|&nbsp;
+  Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" style="color:#1e6b4a">OpenStreetMap</a> contributors
+</footer>
+
+<!-- ═══════════════════════ SCRIPTS ════════════════════════ -->
+<!-- Leaflet JS (map library) -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV/XN2GqUBA=" crossorigin=""></script>
+
+<!-- App scripts -->
+<script src="js/app.js"></script>
+<script src="js/map.js"></script>
+
+</body>
+</html>
